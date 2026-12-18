@@ -92,4 +92,8 @@ details > li {
     flex-direction: column;
   }
 
+  .gallery img {
+    width: 45%;
+  }
+
 }
